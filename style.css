@@ -1,0 +1,221 @@
+/* RESET STYLES - Menghapus margin/padding default browser */
+* {
+    margin: 0;             /* Menghapus margin default semua elemen */
+    padding: 0;            /* Menghapus padding default semua elemen */
+    box-sizing: border-box; /* Memastikan padding/border tidak menambah lebar elemen */
+}
+
+/* STYLE BODY UTAMA */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font modern untuk teks */
+    background: #405d8b;    /* Warna background biru keabu-abuan */
+    min-height: 100vh;       /* Tinggi minimal full viewport height */
+    padding: 40px 20px;      /* Ruang dalam: atas-bawah 40px, kiri-kanan 20px */
+}
+
+/* STYLE KONTAINER UTAMA (KOTAK PUTIH) */
+.container {
+    max-width: 800px;        /* Lebar maksimal kontainer */
+    margin: 0 auto;          /* Membuat kontainer berada di tengah (auto margin kiri-kanan) */
+    background: white;       /* Warna latar putih */
+    border-radius: 12px;     /* Membuat sudut melengkung */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* Bayangan untuk efek 3D */
+    overflow: hidden;        /* Menyembunyikan konten yang keluar dari batas */
+}
+
+/* STYLE HEADER (BAGIAN ATAS FORM) */
+.header {
+    background: #052a53;     /* Warna latar biru tua */
+    color: rgb(255, 255, 255); /* Warna teks putih */
+    text-align: center;      /* Teks di tengah */
+    padding: 25px 20px;      /* Ruang dalam */
+}
+
+.header h1 {
+    font-size: 26px;         /* Ukuran font judul */
+    letter-spacing: 1px;     /* Jarak antar huruf */
+    margin-bottom: 6px;      /* Jarak bawah ke elemen berikutnya */
+}
+
+.header p {
+    font-size: 14px;         /* Ukuran font subjudul */
+    opacity: 0.85;           /* Transparansi 85% (efek sedikit pudar) */
+}
+
+/* STYLE FORM */
+form {
+    padding: 25px 30px;      /* Ruang dalam form */
+}
+
+/* STYLE SECTION (BAGIAN DALAM FORM) */
+.section {
+    margin-bottom: 25px;     /* Jarak bawah antar section */
+    padding-bottom: 15px;    /* Ruang dalam bagian bawah */
+    border-bottom: 1px solid #e0e0e0; /* Garis pemisah bawah abu-abu */
+}
+
+.section:last-child {
+    border-bottom: none;     /* Section terakhir tanpa garis pemisah */
+}
+
+.section h2 {
+    color: #073874;          /* Warna teks biru tua */
+    font-size: 18px;         /* Ukuran font */
+    margin-bottom: 15px;     /* Jarak bawah */
+    padding-bottom: 5px;     /* Ruang dalam bawah */
+    border-bottom: 2px solid #1a1c52; /* Garis bawah biru gelap */
+    display: inline-block;   /* Membuat border hanya selebar teks */
+}
+
+/* STYLE SUB-SECTION (BAGIAN DALAM SECTION) */
+.sub-section {
+    margin: 15px 0;          /* Jarak atas-bawah 15px */
+}
+
+.sub-section h3 {
+    color: #1b4d3e;          /* Warna teks hijau tua */
+    font-size: 15px;         /* Ukuran font */
+    margin-bottom: 10px;     /* Jarak bawah */
+    font-weight: 600;        /* Ketebalan font semi-bold */
+}
+
+/* STYLE GROUP FORM (SETIAP INPUT/ SELECT/ TEXTAREA) */
+.form-group {
+    margin-bottom: 12px;     /* Jarak bawah antar form group */
+}
+
+.form-group label {
+    font-weight: 600;        /* Teks label tebal */
+    margin-bottom: 4px;      /* Jarak bawah ke input */
+    color: #333;             /* Warna teks abu-abu gelap */
+    font-size: 13px;         /* Ukuran font */
+    display: block;          /* Membuat label mengambil 1 baris penuh */
+}
+
+/* STYLE INPUT, SELECT, TEXTAREA */
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;             /* Lebar penuh mengikuti parent */
+    padding: 8px 12px;       /* Ruang dalam: atas-bawah 8px, kiri-kanan 12px */
+    border: 1px solid #164815; /* Garis tepi hijau tua */
+    border-radius: 6px;      /* Sudut melengkung */
+    font-size: 14px;         /* Ukuran font */
+    transition: 0.2s;        /* Animasi halus saat berubah */
+}
+
+/* STYLE SAAT INPUT/ SELECT/ TEXTAREA DIKLIK (FOCUS) */
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #2d6a4f;   /* Ubah warna garis tepi jadi hijau */
+    outline: none;           /* Hilangkan outline default browser */
+    box-shadow: 0 0 0 2px rgba(45, 106, 79, 0.2); /* Efek cahaya hijau transparan */
+}
+
+/* STYLE FORM ROW (BARIS FORM DENGAN 2 KOLOM) */
+.form-row {
+    display: flex;           /* Menggunakan flexbox layout */
+    gap: 15px;               /* Jarak antar elemen dalam baris */
+    flex-wrap: wrap;         /* Membungkus ke baris baru jika tidak muat */
+}
+
+/* STYLE HALF FORM GROUP (LEBAR SETENGAH) */
+.form-group.half {
+    flex: 1;                 /* Fleksibel mengisi ruang yang tersisa */
+    min-width: 120px;        /* Lebar minimal 120px */
+}
+
+/* STYLE RADIO GROUP (TOMbol PILIHAN RADIO) */
+.radio-group {
+    display: flex;           /* Layout flexbox */
+    flex-wrap: wrap;         /* Membungkus jika tidak muat */
+    gap: 15px;               /* Jarak antar radio button */
+    margin-top: 5px;         /* Jarak atas dari label */
+}
+
+.radio-group label {
+    font-weight: normal;     /* Teks tidak tebal (normal) */
+    cursor: pointer;         /* Kursor berubah jadi tangan saat dihover */
+    font-size: 13px;         /* Ukuran font */
+    background: #f5f5f5;     /* Warna latar abu-abu terang */
+    padding: 6px 12px;       /* Ruang dalam */
+    border-radius: 20px;     /* Sudut sangat melengkung (efek pil) */
+    transition: 0.2s;        /* Animasi halus */
+}
+
+.radio-group label:hover {
+    background: #e8f5e9;     /* Warna latar hijau sangat terang saat dihover */
+}
+
+.radio-group input {
+    margin-right: 5px;       /* Jarak kanan antara radio dengan teks */
+}
+
+/* STYLE GROUP TOMBOL */
+.button-group {
+    display: flex;           /* Layout flexbox */
+    gap: 12px;               /* Jarak antar tombol */
+    justify-content: center; /* Tombol berada di tengah secara horizontal */
+    margin-top: 20px;        /* Jarak atas dari elemen sebelumnya */
+}
+
+/* STYLE DASAR TOMBOL */
+.btn {
+    padding: 10px 25px;      /* Ruang dalam tombol */
+    font-size: 14px;         /* Ukuran font */
+    font-weight: bold;       /* Teks tebal */
+    border: none;            /* Hilangkan border default */
+    border-radius: 25px;     /* Sudut melengkung (efek pil) */
+    cursor: pointer;         /* Kursor berubah jadi tangan */
+    transition: 0.2s;        /* Animasi halus */
+}
+
+/* STYLE TOMBOL RESET */
+.btn.reset {
+    background: #6c757d;     /* Warna latar abu-abu */
+    color: white;            /* Teks putih */
+}
+
+.btn.reset:hover {
+    background: #5a6268;     /* Warna lebih gelap saat dihover */
+}
+
+/* STYLE TOMBOL SUBMIT */
+.btn.submit {
+    background: #2d378a;     /* Warna latar biru keunguan */
+    color: white;            /* Teks putih */
+}
+
+.btn.submit:hover {
+    background: #0d132b;     /* Warna Biru tua saat dihover */
+    transform: scale(1.02);  /* Efek membesar sedikit (2%) */
+}
+
+/* MEDIA QUERY - RESPONSIVE UNTUK LAYAR KECIL (HP) */
+@media (max-width: 550px) {
+    .container {
+        margin: 10px;        /* Kurangi margin untuk layar kecil */
+    }
+    
+    form {
+        padding: 20px;       /* Kurangi padding form */
+    }
+    
+    .radio-group {
+        gap: 8px;            /* Kurangi jarak antar radio button */
+    }
+    
+    .radio-group label {
+        padding: 4px 10px;   /* Kurangi padding label radio */
+        font-size: 12px;     /* Perkecil ukuran font */
+    }
+    
+    .button-group {
+        flex-direction: column; /* Tombol disusun vertikal (ke bawah) */
+    }
+    
+    .btn {
+        width: 100%;         /* Tombol mengambil lebar penuh */
+    }
+}
